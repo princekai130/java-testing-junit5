@@ -27,3 +27,6 @@ Make sure you have JDK 25 and Maven installed on your local machine.
 3. Allow Maven to reload and download the required dependencies from the pom.xml file.
 4. Navigate to src/test/java/org/example/SESimpleAddTest.java.
 5. Right-click the file or class name and select Run 'SESimpleAddTest'.
+
+### Test Results
+<img width="874" height="318" alt="image" src="https://github.com/user-attachments/assets/b7fbf851-db13-4df5-8a54-67d0679dd89a" />
