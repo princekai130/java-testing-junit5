@@ -23,3 +23,7 @@ Make sure you have JDK 25 and Maven installed on your local machine.
 1. Clone this repository:
    ```bash
    git clone [https://github.com/your-username/repository-name.git](https://github.com/your-username/repository-name.git)
+2. Open the project in IntelliJ IDEA.
+3. Allow Maven to reload and download the required dependencies from the pom.xml file.
+4. Navigate to src/test/java/org/example/SESimpleAddTest.java.
+5. Right-click the file or class name and select Run 'SESimpleAddTest'.
